@@ -1,0 +1,6 @@
+{
+  "robot": {"id":"go2-lab","model":"go2","interface":"eth1","domain":0,"stop_backend":"vendor-ros","interlock_scope":"ros_cmd_vel","interlock_socket":"/var/lib/safetyhoop/go2-lab/control.sock"},
+  "hoop":{"peer_id":"tower-rk3588","robot_id":"go2-lab","certificate_sha256":"REPLACE_WITH_ENROLLED_PEER_SHA256","allow_stop":false},
+  "cameras":[{"id":"GO2-FRONT","label":"Go2 机身前相机","kind":"go2"}],
+  "camera_primary":"GO2-FRONT"
+}

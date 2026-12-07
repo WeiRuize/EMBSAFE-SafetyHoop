@@ -1,0 +1,13 @@
+{
+  "hoop": {
+    "peer_id": "hoop-rk3588",
+    "robot_id": "go2-lab",
+    "certificate_sha256": "REPLACE_WITH_RK3588_LEAF_CERTIFICATE_SHA256",
+    "allow_stop": false
+  },
+  "robot": {"id": "go2-lab", "model": "go2", "interface": "eth0", "domain": 0},
+  "cameras": [
+    {"id": "GO2-FRONT", "label": "Go2 机身前置相机", "kind": "go2"}
+  ],
+  "camera_primary": "GO2-FRONT"
+}

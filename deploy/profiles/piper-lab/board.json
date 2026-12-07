@@ -1,0 +1,5 @@
+{
+  "listen":"0.0.0.0","dashboard_port":8893,"peer_port":8894,
+  "sensor_id":"PIPER-WRIST-D405",
+  "video_device":"/dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_405_Intel_R__RealSense_TM__Depth_Camera_405-video-index4"
+}

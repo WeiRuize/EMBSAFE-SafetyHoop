@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+<marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#486b86"/></marker>
+<marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#486b86"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#486b86"/></marker>
+</defs><rect width="1920" height="1080" fill="#ffffff"/>
+<text x="64" y="78" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">安全箍软件架构</text>
+<text x="650" y="78" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">旁路感知  ·  持续联锁  ·  人工审核恢复</text>
+<line x1="64" y1="112" x2="1856" y2="112" stroke="#aab9c6"/>
+<text x="64" y="171" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">01   感知、算法与人工决策</text>
+<rect x="64" y="198" width="360" height="146" rx="5" fill="#fff" stroke="#b7c3cc" stroke-width="1.4"/>
+<text x="90" y="243" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">机器人感知</text>
+<text x="90" y="285" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">相机画面 · 关节与速度反馈</text>
+<text x="90" y="317" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">复用原数据源，保留原订阅</text>
+<rect x="530" y="198" width="360" height="146" rx="5" fill="#f8fafc" stroke="#8fa4b6" stroke-width="1.4" stroke-dasharray="7 6"/>
+<text x="556" y="243" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">RK3588 安全箍</text>
+<text x="556" y="285" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">接收感知 → 判定回传</text>
+<text x="556" y="317" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">算法占位 · 自动停机未授权</text>
+<rect x="996" y="198" width="360" height="146" rx="5" fill="#fff" stroke="#b7c3cc" stroke-width="1.4"/>
+<text x="1022" y="243" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">Dashboard</text>
+<text x="1022" y="285" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">画面、状态、停机与审核</text>
+<text x="1022" y="317" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">React + TypeScript · 登录鉴权</text>
+<polyline points="244,344 244,440" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="710,344 710,440" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#blue)" marker-start="url(#blue)"/>
+<polyline points="1176,344 1176,440" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#blue)" marker-start="url(#blue)"/>
+<text x="268" y="397" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">旁路采集</text>
+<text x="734" y="397" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">mTLS · 感知与控制双通道</text>
+<text x="1200" y="397" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">HTTPS</text>
+<rect x="64" y="440" width="1292" height="150" rx="5" fill="#eff4f8" stroke="#8fa4b6" stroke-width="1.4"/>
+<text x="90" y="483" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">02   统一控制网关</text>
+<text x="363" y="481" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">每机器人一实例  /  Python + aiohttp</text>
+<text x="90" y="529" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">身份与请求校验</text>
+<text x="90" y="563" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">通信认证 · 目标授权 · 防重放</text>
+<text x="522" y="529" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">停机协调与回执</text>
+<text x="522" y="563" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">请求受理 → 驱动应答 → 联锁确认</text>
+<text x="981" y="529" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">状态与审计</text>
+<text x="981" y="563" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">帧时效 · 心跳 · SQLite</text>
+<text x="64" y="639" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">03   实际运动控制链路</text>
+<polyline points="710,590 710,670" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<text x="734" y="636" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">锁定 / 审核放行</text>
+<polyline points="1176,670 1176,590" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="1200" y="636" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">实际反馈</text>
+<rect x="64" y="670" width="360" height="146" rx="5" fill="#fff" stroke="#b7c3cc" stroke-width="1.4"/>
+<text x="90" y="715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">原业务控制</text>
+<text x="90" y="757" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">导航 / PICO 遥操 / 模型输出</text>
+<text x="90" y="789" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">经受控入口提交运动指令</text>
+<rect x="530" y="670" width="360" height="146" rx="5" fill="#eff4f8" stroke="#8fa4b6" stroke-width="1.4"/>
+<text x="556" y="715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">持续运动联锁</text>
+<text x="556" y="757" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">锁定后拦截后续运动指令</text>
+<text x="556" y="789" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">Go2 ROS / PiPER CAN 写入前</text>
+<rect x="996" y="670" width="360" height="146" rx="5" fill="#fff" stroke="#b7c3cc" stroke-width="1.4"/>
+<text x="1022" y="715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">机型适配 → 机器人</text>
+<text x="1022" y="757" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">SDK / DDS / CAN</text>
+<text x="1022" y="789" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">Go2 停走 / PiPER 使能保持</text>
+<polyline points="424,744 530,744" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<polyline points="890,744 996,744" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<text x="64" y="864" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">恢复流程</text>
+<rect x="64" y="885" width="192" height="77" rx="5" fill="#fff" stroke="#d5e1e9" stroke-width="1.4"/>
+<text x="81" y="914" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">停机锁定</text>
+<text x="81" y="943" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">保存当前锁定</text>
+<polyline points="256,923 276,923" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="276" y="885" width="192" height="77" rx="5" fill="#fff" stroke="#d5e1e9" stroke-width="1.4"/>
+<text x="293" y="914" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">反馈确认</text>
+<text x="293" y="943" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">确认停稳 / 保持</text>
+<polyline points="468,923 488,923" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="488" y="885" width="192" height="77" rx="5" fill="#fff" stroke="#d5e1e9" stroke-width="1.4"/>
+<text x="505" y="914" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">人工审核</text>
+<text x="505" y="943" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">绑定本次锁定</text>
+<polyline points="680,923 700,923" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="700" y="885" width="192" height="77" rx="5" fill="#fff" stroke="#d5e1e9" stroke-width="1.4"/>
+<text x="717" y="914" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">接收新指令</text>
+<text x="717" y="943" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">旧任务不续跑</text>
+<text x="64" y="987" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">放行后：Go2 先收新零速；PiPER 更换运动许可，拒绝旧指令。</text>
+<rect x="996" y="864" width="360" height="98" rx="5" fill="#fff" stroke="#8fa4b6" stroke-width="1.4"/>
+<text x="1020" y="902" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">独立硬件急停</text>
+<text x="1020" y="935" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">独立于软件的设备安全回路</text>
+<polyline points="1176,864 1176,816" fill="none" stroke="#486b86" stroke-width="2" stroke-linejoin="round" marker-end="url(#red)"/>
+<rect x="1400" y="156" width="456" height="832" rx="5" fill="#fafbfc" stroke="#b7c3cc" stroke-width="1.4"/>
+<text x="1428" y="200" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="32" font-weight="600" fill="#20384b">核心安全机制</text>
+<text x="1428" y="240" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">01</text>
+<text x="1470" y="240" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">身份与授权</text>
+<text x="1428" y="274" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">TLS 1.3 双向认证 · 证书指纹</text>
+<text x="1428" y="304" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">设备与目标绑定 · 停机权限</text>
+<line x1="1428" y1="338" x2="1828" y2="338" stroke="#ccdbe5"/>
+<text x="1428" y="361" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">02</text>
+<text x="1470" y="361" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">请求防护</text>
+<text x="1428" y="395" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">5 秒 nonce · 绑定目标与请求</text>
+<text x="1428" y="425" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">单次消费 · 幂等去重 · 同源校验</text>
+<line x1="1428" y1="459" x2="1828" y2="459" stroke="#ccdbe5"/>
+<text x="1428" y="482" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">03</text>
+<text x="1470" y="482" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">锁定持久化</text>
+<text x="1428" y="516" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">锁定与审核记录落盘</text>
+<text x="1428" y="546" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">重启、重插不解除已有锁定</text>
+<line x1="1428" y1="580" x2="1828" y2="580" stroke="#ccdbe5"/>
+<text x="1428" y="603" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">04</text>
+<text x="1470" y="603" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">反馈核验</text>
+<text x="1428" y="637" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">新鲜反馈确认停稳与姿势保持</text>
+<text x="1428" y="667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">接口应答不等于停稳确认</text>
+<line x1="1428" y1="701" x2="1828" y2="701" stroke="#ccdbe5"/>
+<text x="1428" y="724" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">05</text>
+<text x="1470" y="724" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">全程可追溯</text>
+<text x="1428" y="758" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">SQLite 关联帧 ID、请求与审核</text>
+<text x="1428" y="788" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">区分受理、应答和联锁确认</text>
+<line x1="1428" y1="822" x2="1828" y2="822" stroke="#ccdbe5"/>
+<text x="1428" y="845" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">06</text>
+<text x="1470" y="845" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="600" fill="#20384b">账户与运行保障</text>
+<text x="1428" y="879" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">scrypt · 7 天可撤销会话</text>
+<text x="1428" y="909" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">已登记硬件匹配 · 服务自启</text>
+<text x="64" y="1026" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">控制边界  Go2 原厂遥控与直写 DDS / CAN 的旁路不在当前联锁范围；安全箍心跳丢失当前只告警。</text>
+<text x="64" y="1055" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22" font-weight="400" fill="#3d4852">部署说明  逻辑模块可跨感知塔与独立板部署；公网四机型使用隔离模拟实例；G1-D / RANGER MINI V3 待真机闭环。</text>
+</svg>

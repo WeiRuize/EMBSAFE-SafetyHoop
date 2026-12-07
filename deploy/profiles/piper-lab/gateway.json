@@ -1,0 +1,6 @@
+{
+  "robot": {"id":"piper-lab","model":"piper","interface":"usb:piper-can","interlock_scope":"piper_joint_can","interlock_socket":"/var/lib/safetyhoop/piper-lab/control.sock"},
+  "hoop": {"peer_id":"hoop-piper","robot_id":"piper-lab","certificate_sha256":"REPLACE_WITH_ENROLLED_PEER_SHA256","allow_stop":false},
+  "cameras":[{"id":"PIPER-WRIST-D405","label":"PiPER 腕部 D405","kind":"ros2-jpeg","topic":"/piper/wrist/color/image_raw/compressed"}],
+  "camera_primary":"PIPER-WRIST-D405"
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=Advertise the SafetyHoop HTTPS Dashboard (%i)
+After=avahi-daemon.service safetyhoop-console@%i.service
+Requires=avahi-daemon.service safetyhoop-console@%i.service
+StartLimitIntervalSec=0
+
+[Service]
+User=safetyhoop
+EnvironmentFile=/etc/safetyhoop/robots/%i.env
+ExecStart=/usr/bin/avahi-publish-service "SafetyHoop %i" _https._tcp ${DASHBOARD_PORT} path=/ robot=%i
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=Safety Hoop Go2 ROS interlock dashboard
+Wants=safetyhoop-go2-ros-gate.service
+After=safetyhoop-go2-ros-gate.service
+
+[Service]
+User=gs
+Group=gs
+WorkingDirectory=/home/gs/safetyhoop-go2-lab.9OrpwlkC
+UMask=0077
+ExecStart=:/bin/bash -c 'source /opt/ros/humble/setup.bash && password="$(cat runtime/operator.password)" && export SAFETYHOOP_OPERATOR_PASSWORD="$password" && exec /home/gs/lightnav-shadow/venv/bin/python -u -m safetyhoop --config config.dashboard-onboard.json --port 8876 --hoop-port 8877 --database runtime/go2-dashboard-live.sqlite3 --cert pki/gateway.pem --key pki/gateway.key --client-ca pki/ca.pem'
+Restart=on-failure
+RestartSec=3s
+
+[Install]
+WantedBy=multi-user.target

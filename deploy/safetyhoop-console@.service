@@ -1,0 +1,17 @@
+[Unit]
+Description=SafetyHoop HTTPS Dashboard on the independent board (%i)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=safetyhoop
+WorkingDirectory=/opt/safetyhoop
+EnvironmentFile=/etc/safetyhoop/robots/%i.env
+ExecStart=/opt/safetyhoop/venv/bin/python -m deploy.tls_console --listen 0.0.0.0 --port ${DASHBOARD_PORT} --cert /etc/safetyhoop/robots/%i/dashboard.pem --key /etc/safetyhoop/robots/%i/dashboard.key --upstream ${TOWER} --upstream-port ${TOWER_DASHBOARD_PORT} --server-name ${TOWER} --ca ${CA}
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

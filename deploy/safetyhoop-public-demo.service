@@ -1,0 +1,25 @@
+[Unit]
+Description=SafetyHoop four-model simulation dashboard
+After=network.target
+
+[Service]
+User=safetyhoop
+Group=safetyhoop
+WorkingDirectory=/opt/safetyhoop-public-demo/current
+StateDirectory=safetyhoop-public-demo
+StateDirectoryMode=0700
+LoadCredential=viewer.password:/etc/safetyhoop/viewers/ranger-mini-v3.password
+Environment=SAFETYHOOP_VIEWER_PASSWORD_FILE=/run/credentials/safetyhoop-public-demo.service/viewer.password
+ExecStart=/opt/safetyhoop/venv/bin/python -m safetyhoop --host 127.0.0.1 --port 18945 --viewer-port 18942 --public-demo-db /var/lib/safetyhoop-public-demo/demo.sqlite3 --history-db ranger-mini=/var/lib/safetyhoop/ranger-mini-v3/gateway.sqlite3
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

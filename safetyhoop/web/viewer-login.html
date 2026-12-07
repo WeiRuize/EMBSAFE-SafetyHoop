@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="{{mode}}" data-registration="{{registration}}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>EMBSAFE · {{title}}</title>
+<link rel="icon" href="/embsafe-icon.png"><link rel="stylesheet" href="/auth.css?v=particle-field-2">
+<script src="/auth.js?v=particle-field-2" defer></script>
+</head>
+<body>
+<canvas id="auth-background" aria-hidden="true"></canvas>
+<main class="auth-shell">
+<section class="brand-panel" aria-label="EMBSAFE">
+  <canvas id="auth-field" aria-hidden="true"></canvas>
+  <a class="brand" href="/"><img src="/embsafe-logo.png" alt="EMBSAFE"></a>
+  <div class="brand-copy"><span class="eyebrow">ROBOT SAFETY CONSOLE</span>
+    <h1 data-i18n="机器人安全，始终在线。">机器人安全，<br>始终在线。</h1>
+    <p data-i18n="连接感知、风险判定与运动联锁，让每一次操作都有据可查。">连接感知、风险判定与运动联锁，<br>让每一次操作都有据可查。</p>
+  </div>
+  <div class="particle-space" aria-hidden="true"></div>
+  <div class="brand-footer"><span>EMBSAFE</span><span data-i18n="安全箍控制台">安全箍控制台</span></div>
+</section>
+<section class="form-panel">
+<div class="language" role="group" aria-label="Language"><button type="button" data-lang="zh-CN">中文</button><button type="button" data-lang="en">EN</button></div>
+<div class="form-content">
+  <div class="form-heading"><span class="eyebrow" data-i18n="账户中心">账户中心</span><h2 data-i18n="{{title}}">{{title}}</h2>
+    <p {{login_hidden}} data-i18n="登录后进入你的机器人安全控制台。">登录后进入你的机器人安全控制台。</p>
+    <p {{register_hidden}} data-i18n="创建账号，体验四机型模拟控制与操作审计。">创建账号，体验四机型模拟控制与操作审计。</p>
+  </div>
+  <form action="{{action}}" method="post">
+    <label><span data-i18n="登录账号">登录账号</span><input name="username" autocomplete="username" required maxlength="32" autocapitalize="none" spellcheck="false" placeholder="username"></label>
+    <small class="hint" {{register_hidden}} data-i18n="3–32 位小写字母、数字或下划线，以字母开头">3–32 位小写字母、数字或下划线，以字母开头</small>
+    <fieldset {{register_hidden}} {{register_disabled}}>
+      <label><span data-i18n="显示名称">显示名称</span><input name="display_name" autocomplete="nickname" required maxlength="60" data-placeholder="你希望展示的名称" placeholder="你希望展示的名称"></label>
+    </fieldset>
+    <label><span data-i18n="密码">密码</span><div class="password-field"><input name="password" type="password" autocomplete="{{autocomplete}}" required maxlength="128"><button type="button" class="password-toggle" data-target="password" data-i18n="显示">显示</button></div></label>
+    <small class="hint" {{register_hidden}} data-i18n="使用 12–128 个字符">使用 12–128 个字符</small>
+    <fieldset {{register_hidden}} {{register_disabled}}>
+      <label><span data-i18n="确认密码">确认密码</span><div class="password-field"><input name="confirm_password" type="password" autocomplete="new-password" required maxlength="128"><button type="button" class="password-toggle" data-target="confirm_password" data-i18n="显示">显示</button></div></label>
+    </fieldset>
+    <p class="error" role="alert" {{error_hidden}} data-i18n="{{error}}">{{error}}</p>
+    <button class="submit" type="submit" data-i18n="{{submit}}">{{submit}}</button>
+  </form>
+  <p class="switch" {{login_hidden}} {{signup_hidden}}><span data-i18n="还没有账号？">还没有账号？</span> <a href="/viewer/register" data-i18n="创建账号">创建账号</a></p>
+  <p class="switch" {{register_hidden}}><span data-i18n="已有账号？">已有账号？</span> <a href="/" data-i18n="返回登录">返回登录</a></p>
+</div>
+<p class="session-note" data-i18n="登录状态保留 7 天，可随时在个人信息中退出。">登录状态保留 7 天，可随时在个人信息中退出。</p>
+</section>
+</main>
+</body></html>

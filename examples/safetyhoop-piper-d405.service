@@ -1,0 +1,16 @@
+[Unit]
+Description=Safety Hoop PiPER wrist D405 color publisher
+After=local-fs.target
+StartLimitIntervalSec=0
+
+[Service]
+User=gs
+WorkingDirectory=/home/gs/safetyhoop-piper.knt4Xinn
+UMask=0077
+ExecStartPre=/usr/bin/test -c /dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_405_Intel_R__RealSense_TM__Depth_Camera_405-video-index4
+ExecStart=/bin/bash -c 'source /opt/ros/humble/setup.bash && exec /home/gs/lightnav-shadow/venv/bin/python -u -m examples.piper_d405_publisher --device /dev/v4l/by-id/usb-Intel_R__RealSense_TM__Depth_Camera_405_Intel_R__RealSense_TM__Depth_Camera_405-video-index4 --topic /piper/wrist/color/image_raw/compressed'
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

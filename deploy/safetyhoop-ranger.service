@@ -1,0 +1,19 @@
+[Unit]
+Description=SafetyHoop RANGER MINI V3 gateway and HTTPS Dashboard
+After=network.target
+
+[Service]
+User=safetyhoop
+Group=safetyhoop
+WorkingDirectory=/opt/safetyhoop-ranger/current
+EnvironmentFile=/etc/safetyhoop/robots/ranger-mini-v3/operator.env
+StateDirectory=safetyhoop/ranger-mini-v3
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/opt/safetyhoop/venv/bin/python -m safetyhoop --config /etc/safetyhoop/robots/ranger-mini-v3/gateway.json --host 0.0.0.0 --port 8895 --hoop-host 127.0.0.1 --hoop-port 8896 --cert /etc/safetyhoop/robots/piper-lab/dashboard.pem --key /etc/safetyhoop/robots/piper-lab/dashboard.key --client-ca /etc/safetyhoop/robots/ranger-mini-v3/peer.pem --database /var/lib/safetyhoop/ranger-mini-v3/gateway.sqlite3
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

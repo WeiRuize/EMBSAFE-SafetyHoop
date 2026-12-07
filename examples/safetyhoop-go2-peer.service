@@ -1,0 +1,17 @@
+[Unit]
+Description=Safety Hoop Go2 read-only mTLS client
+After=safetyhoop-go2-dashboard.service
+Wants=safetyhoop-go2-dashboard.service
+StartLimitIntervalSec=0
+
+[Service]
+User=gs
+WorkingDirectory=/home/gs/safetyhoop-go2-lab.9OrpwlkC
+UMask=0077
+ExecStart=/home/gs/lightnav-shadow/venv/bin/python -u -m examples.piper_readonly_peer --gateway wss://127.0.0.1:8877 --peer-id tower-rk3588 --robot-id go2-lab --sensor-id GO2-FRONT --ca pki/ca.pem --cert pki/rk3588.pem --key pki/rk3588.key
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

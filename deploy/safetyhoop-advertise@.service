@@ -1,0 +1,20 @@
+[Unit]
+Description=SafetyHoop advertise (%i)
+Wants=avahi-daemon.service
+After=avahi-daemon.service
+StartLimitIntervalSec=0
+
+[Service]
+User=safetyhoop
+WorkingDirectory=/opt/safetyhoop
+EnvironmentFile=-/etc/safetyhoop/robots/%i.ros-env
+StateDirectory=safetyhoop/%i
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/opt/safetyhoop/deploy/board-entry advertise %i
+Restart=always
+RestartSec=2
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

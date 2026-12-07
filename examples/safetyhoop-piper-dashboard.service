@@ -1,0 +1,14 @@
+[Unit]
+Description=Safety Hoop PiPER Dashboard and gateway
+After=local-fs.target
+
+[Service]
+User=gs
+WorkingDirectory=/home/gs/safetyhoop-piper.knt4Xinn
+UMask=0077
+ExecStart=:/bin/bash -c 'source /opt/ros/humble/setup.bash && password="$(cat runtime/piper-password)" && export SAFETYHOOP_OPERATOR_PASSWORD="$password" && exec /home/gs/lightnav-shadow/venv/bin/python -u -m safetyhoop --config config.piper.json --port 8893 --hoop-port 8894 --database runtime/gateway.sqlite3 --cert runtime/piper-cert.pem --key runtime/piper-key.pem --client-ca runtime/hoop-piper/client-ca.pem'
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

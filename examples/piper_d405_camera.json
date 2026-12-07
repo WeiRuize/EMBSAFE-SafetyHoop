@@ -1,0 +1,11 @@
+{
+  "cameras": [
+    {
+      "id": "PIPER-WRIST-D405",
+      "label": "PiPER 腕部 D405",
+      "kind": "ros2-jpeg",
+      "topic": "/piper/wrist/color/image_raw/compressed"
+    }
+  ],
+  "camera_primary": "PIPER-WRIST-D405"
+}

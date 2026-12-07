@@ -1,0 +1,15 @@
+[Unit]
+Description=Safety Hoop PiPER read-only mTLS client
+After=safetyhoop-piper-dashboard.service
+StartLimitIntervalSec=0
+
+[Service]
+User=gs
+WorkingDirectory=/home/gs/safetyhoop-piper.knt4Xinn
+UMask=0077
+ExecStart=/home/gs/lightnav-shadow/venv/bin/python -u -m examples.piper_readonly_peer --gateway wss://127.0.0.1:8894 --peer-id hoop-piper --robot-id piper-lab --sensor-id PIPER-WRIST-D405 --ca runtime/piper-cert.pem --cert runtime/hoop-piper/client.pem --key runtime/hoop-piper/client.key
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

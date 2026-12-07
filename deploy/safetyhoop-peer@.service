@@ -1,0 +1,18 @@
+[Unit]
+Description=SafetyHoop registered read-only mTLS client (%i)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=safetyhoop
+WorkingDirectory=/opt/safetyhoop
+EnvironmentFile=/etc/safetyhoop/robots/%i.env
+ExecStart=/opt/safetyhoop/venv/bin/python -u -m examples.piper_readonly_peer --gateway ${GATEWAY} --peer-id ${PEER_ID} --robot-id %i --sensor-id ${SENSOR_ID} --ca ${CA} --cert ${CERT} --key ${KEY}
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

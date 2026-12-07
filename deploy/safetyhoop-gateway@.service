@@ -1,0 +1,21 @@
+[Unit]
+Description=SafetyHoop gateway (%i)
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=safetyhoop
+WorkingDirectory=/opt/safetyhoop
+EnvironmentFile=-/etc/safetyhoop/robots/%i.ros-env
+StateDirectory=safetyhoop/%i
+StateDirectoryMode=0700
+Environment=SAFETYHOOP_REQUIRE_BINDING=1
+UMask=0077
+ExecStart=/opt/safetyhoop/deploy/board-entry gateway %i
+Restart=always
+RestartSec=2
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

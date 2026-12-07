@@ -1,0 +1,4 @@
+{
+  "listen":"0.0.0.0","dashboard_port":8876,"peer_port":8877,
+  "cmd_vel":"/GSM20260005/cmd_vel","gated_cmd_vel":"/safetyhoop/go2/cmd_vel_gated"
+}

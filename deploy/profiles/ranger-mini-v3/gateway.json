@@ -1,0 +1,4 @@
+{
+  "robot": {"id": "ranger-mini-v3", "model": "ranger-mini", "variant": "v3", "helper": "/opt/safetyhoop-ranger/current/bin/ranger-mini-v3"},
+  "hoop": {"peer_id": "rk3588-ranger", "robot_id": "ranger-mini-v3", "certificate_sha256": "REPLACE_WITH_ENROLLED_PEER_SHA256", "allow_stop": false}
+}

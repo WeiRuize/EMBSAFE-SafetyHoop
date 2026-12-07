@@ -1,0 +1,23 @@
+{
+  "name": "safetyhoop-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && esbuild src/main.tsx --bundle --jsx=automatic --minify --legal-comments=inline --target=es2022 --outfile=../safetyhoop/web/app.js",
+    "test:e2e": "npm run build && playwright test",
+    "format": "prettier --write src tests playwright.config.ts"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  }
+}
